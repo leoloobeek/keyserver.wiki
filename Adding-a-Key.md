@@ -4,5 +4,5 @@ Using `new <dnskey|httpkey>` gets to the respective menu to add the key. As with
 Use Constraints to automate switching the key status.
 
 * HitLimit: Turn key off after it has been accessed X amount of times
-* HitMax: Turn key on after it has been accessed X amoutn of times
+* HitMax: Turn key on after it has been accessed X amount of times
 * Time: Turn key on in between a time range (00:00-23:59)
