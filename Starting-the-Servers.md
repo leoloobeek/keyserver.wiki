@@ -4,6 +4,7 @@ Setup http:
 ```
 config http
 ```
+There is a `wwwroot` folder provided to store various html files for default values or for using HTTP keys. the HTTP server requires a "default response" which it will always return unless an HTTP key is active.
 
 Setup dns:
 ```
