@@ -1,4 +1,4 @@
-Using `new <dnskey|httpkey>` gets to the respective menu to add the key.As with server settings, use `info` to view the current settings along with `set <setting> <value>`.
+Using `new <dnskey|httpkey>` gets to the respective menu to add the key. As with server settings, use `info` to view the current settings along with `set <setting> <value>`.
 
 **Constraints:**
 Use Constraints to automate switching the key status.
